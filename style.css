@@ -1,0 +1,71 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+/* style.css */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to bottom, #cfefff, #f0f9ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+  max-width: 400px;
+  background: #ffffffcc;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+h1 {
+  font-size: 24px;
+  color: #004d7a;
+ 
+}
+
+.search-box {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.weather-card {
+  background: #e0f7fa;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.weather-card h2 {
+  margin: 0;
+  color: #004d7a;
+}
+
+.weather-card h3 {
+  font-size: 36px;
+  margin: 5px 0;
+  color: #0077b6;
+}
+
+.status {
+  font-size: 18px;
+  color: #444;
+}
+
+.info {
+  margin-top: 10px;
+  text-align: left;
+  font-size: 16px;
+}
+
+.info i {
+  margin-right: 8px;
+  color:#0096c7;
+}
